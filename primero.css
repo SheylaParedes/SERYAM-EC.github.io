@@ -1,0 +1,432 @@
+.navbar-container {
+    padding-top: 20px;
+    padding-bottom: 20px;
+    background-color: #ffffff; 
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.centered-menu {
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    max-width: 1200px; 
+    margin: 0 auto; 
+    padding: 0 20px;
+}
+
+.menu-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex; 
+    flex-grow: 1;
+}
+
+.menu-list li {
+    padding: 0 15px;
+}
+
+.menu-list a {
+    text-decoration: none; 
+    color: #4a4a4a;
+    font-size: 26px;
+    font-weight: 600; 
+    letter-spacing: 0.5px;
+    transition: color 0.3s;
+}
+
+.menu-list a:hover{
+    color:#4C8D16;
+	    }
+
+.menu-left {
+    justify-content: flex-end;
+}
+
+.logo-circle {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%; 
+    overflow: hidden;
+    margin: 0 40px;  
+    box-sizing: content-box; 
+}
+
+.logo-circle img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    display: block;
+}
+
+.separator-line {
+    width: 80%; 
+    max-width: 1000px;
+    height: 1px; 
+    background-color: #dccfbe; 
+    margin: 20px auto 0 auto;
+}
+			
+p {
+    font-size: 20px;	
+    }	
+	
+#fondo1{
+    margin-left:10px;
+    font-family: Georgia;
+	background:"fondo.jpeg";
+	}
+
+
+a{
+    color:black;
+    text-decoration: none;
+	font-size: 25px;
+	}
+		
+.contenido{
+   margin-top: 90px;   
+           }
+		   
+.seccion-introduccion {
+    display: flex; 
+    align-items: flex-start; 
+    gap: 40px; 
+    padding: 90px; 
+}
+
+.introduccion-imagen {
+    flex: 2; 
+}
+
+.introduccion-imagen img {
+    max-width: 70%; 
+    height: auto;
+	margin-left: 100px;
+	border-radius:5px;
+}
+
+#gris {
+	color:#12351E;
+	font-size:22px;
+	}
+	
+.mv-table {
+    width: 100%;
+    max-width: 1200px;
+    border-collapse: separate; 
+    border-spacing: 20px 0;
+    margin: 50px auto;
+    font-family: Georgia;
+}
+
+
+.mv-header, .mv-content {
+    vertical-align: top;
+    padding: 0;
+    width: 50%;
+}
+
+.mv-header {
+    padding-top: 25px; 
+    padding-left: 25px;
+    padding-right: 25px;
+}
+.mv-content {
+    padding-bottom: 25px;
+    padding-left: 25px;
+    padding-right: 25px;
+}
+
+.mv-header, .mv-content {
+    background-color: white;
+    border: 1px solid #e0e0e0;
+}
+
+.mv-header {
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+}
+
+.mv-content {
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+}
+
+
+@media (max-width: 767px) {
+    .mv-table {
+        border-spacing: 0 20px; 
+    }
+    .mv-header, .mv-content {
+        width: 100%;
+        display: block;
+        padding: 20px;
+        border-radius: 8px !important;
+    }
+    .mv-header {
+        margin-bottom: -1px;
+    }
+	}
+
+
+.mv-title {
+    font-size: 1.8em;
+    font-weight: bold;
+    margin: 0;
+    color: #53871D;
+}
+
+.mv-content p {
+    font-size: 1em;
+    line-height: 1.6;
+    color: #666;
+    margin-top: 10px;
+}
+
+.team-table {
+    width: 100%;
+    max-width: 1050px;
+    border-collapse: separate;
+    border-spacing: 30px;
+    margin: 50px auto;
+    font-family: Georgia;
+    table-layout: fixed;
+}
+
+
+.member-cell {
+    padding: 0; 
+    vertical-align: top; 
+}
+
+
+.member-card {
+    background-color: #fff;
+    border-radius: 8px;
+    overflow: hidden; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    display: block; 
+    text-align: center;
+}
+
+.member-photo {
+    width: 70%; 
+    max-width: 240px;
+    height: 260px; 
+	padding:5px;
+    object-fit: cover; 
+    display: block;
+    margin: 0 auto 15px auto;
+    border-radius: 10px; 
+}
+
+.member-info {
+    padding: 10px;
+}
+
+.member-info h3 {
+    font-size: 1.1em;
+    font-weight: 550;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.member-info .role {
+    font-size: 0.9em;
+    color: #99DA52;
+    margin: 0;
+}
+
+
+@media (max-width: 747px) {
+    .team-table {
+        display: block; 
+        border-spacing: 0;
+        margin-top: 20px;
+        margin-bottom: 20px;
+    }
+    
+    .team-table tr {
+        display: block;
+        margin-bottom: 20px;
+    }
+
+    .member-cell {
+        display: block;
+        width: 100%;
+        margin-bottom: 20px; 
+    }
+	
+    .member-card {
+        max-width: 70%; 
+        margin: 0 auto;
+    }
+}
+
+h3 {
+    padding: 15px;
+    font-size:20px;
+	color: #3C6115;
+	}
+
+#body3{
+    background-image: url("https://media.istockphoto.com/id/1217216447/es/foto/amarillo-menta-verde-teal-turquesa-ombre-grunge-fondo-pastel-primavera-patr%C3%B3n-abstracto-piedra.jpg?s=612x612&w=0&k=20&c=3GS0Pr2Q31pQTacqVZb1HmwX6vU6Rx6A7uaC_QfiVn8=");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+#body2{
+    background-image: url("https://i.pinimg.com/1200x/57/ac/d3/57acd3e192505b6986aadfe0318d77fd.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.product-collage-table {
+    width: 90%;
+    max-width: 1000px; 
+    margin: 30px auto; 
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+.collage-cell {
+    padding: 10px; 
+    text-align: center;
+    border: none;
+}
+
+.product-img {
+    width: 90%;
+    height: 300px; 
+    object-fit: cover; 
+    display: block;
+    border-radius: 4px;
+    transition: transform 0.3s; 
+}
+
+.empty-cell {
+    background-color: #f5f5f5;
+}
+
+.product-img:hover {
+    transform: scale(1.05);
+}
+
+@media (max-width: 767px) {
+    .product-collage-table {
+        display: block; 
+    }
+    
+    .product-collage-table tr {
+        display: flex;
+        flex-wrap: wrap; 
+    }
+
+    .collage-cell {
+        width: 50%; 
+        box-sizing: border-box;
+    }
+    
+    .product-img {
+        height: 250px; 
+    }
+    
+    .empty-cell {
+        display: none;
+    }
+}
+
+.contact-section {
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.5em;
+    margin-bottom: 40px;
+    color: #333;
+}
+
+.contact-layout {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.social-block, .maps-block {
+    flex: 1; 
+    min-width: 300px; 
+    background-color: #f9f9f9;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.block-title {
+    color: #ACD05D;
+    font-size: 1.5em;
+    margin-bottom: 15px;
+}
+
+.social-links {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.social-link {
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    text-align: center;
+    color: white;
+    transition: background-color 0.3s;
+}
+
+.whatsapp {
+    background-color: #25D366;
+}
+.whatsapp:hover {
+    background-color: #128C7E;
+}
+
+.instagram {
+    background-color: #E1306C; 
+}
+.instagram:hover {
+    background-color: #C135A1;
+}
+
+.facebook {
+    background-color: #3b5998;
+}
+.facebook:hover {
+    background-color: #2d4373;
+}
+
+.map-container {
+    margin-top: 20px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    overflow: hidden; 
+}
+
+.address {
+    font-weight: bold;
+    color: #555;
+    text-align: center;
+}
+
+@media (max-width: 768px) {
+    .contact-layout {
+        flex-direction: column;
+    }
+}
